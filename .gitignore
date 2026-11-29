@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+bin/
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# H2 Database
+data/
+
+# Logs
+*.log
+
+# 별도 프로젝트 (이 저장소에 포함하지 않음)
+jamkubot/
